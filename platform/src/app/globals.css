@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: only light;
+}
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+  }
+
+  html:focus-within {
+    scroll-behavior: smooth;
+  }
+
+  :focus-visible {
+    outline: 2px solid #3f51b5;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: #3f51b5;
+    color: white;
+  }
+}
